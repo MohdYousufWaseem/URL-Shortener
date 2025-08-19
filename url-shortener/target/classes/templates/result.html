@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Shortened URL</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f5f5f5; text-align: center; padding: 50px; }
+        .box { background: white; padding: 20px; border-radius: 10px; display: inline-block; }
+        a { color: #007BFF; font-weight: bold; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h2>Your Shortened URL</h2>
+    <p>
+        <a th:href="${fullShortUrl}" th:text="${fullShortUrl}"></a>
+    </p>
+    <a href="/">Shorten another</a>
+</div>
+</body>
+</html>
